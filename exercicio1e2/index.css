@@ -1,0 +1,16 @@
+/* Exercício 2 */
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+/* Exercício 1 */
+.card {
+  font-family: "Segoe UI", sans-serif;
+  width: 300px;
+  border: 2px solid #000;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.5);
+}

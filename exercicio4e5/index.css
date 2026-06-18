@@ -1,0 +1,27 @@
+/* Exercício 4 */
+.main {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  height: 100vh;
+}
+.box {
+  width: 100px;
+  height: 100px;
+  background-color: #f0f0f0;
+  border: 1px solid black;
+  margin: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Exercício 5 */
+/* Media Query para telas com largura máxima de 600px */
+@media (max-width: 600px) {
+  .main {
+    flex-direction: column; /* Altera o eixo principal para vertical */
+    justify-content: center; /* Centraliza as caixas verticalmente */
+  }
+}
